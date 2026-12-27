@@ -1076,8 +1076,8 @@ h1, h2, h3 {
   white-space: nowrap;
 }
 @media (max-width: 640px) {
-  .legal-inner { overflow-x: auto; }
-  .compare-table { font-size: 0.82rem; }
+
+  .compare-table { font-size: 0.82rem; display: block; overflow-x: auto; }
   .compare-table tbody th { white-space: normal; }
 }
 
